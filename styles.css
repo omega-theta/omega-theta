@@ -176,11 +176,22 @@ section[id] {
   letter-spacing: 0.02em;
 }
 
+.btn-primary.btn-lg {
+  background: var(--gold-deep);
+  color: var(--white) !important;
+}
+
+.btn-primary.btn-lg:hover {
+  background: var(--white);
+  color: var(--black) !important;
+}
+
 .icon-link {
-  display: inline-flex;
+  display: flex;
+  width: fit-content;
   align-items: center;
   gap: 6px;
-  margin-left: 4px;
+  margin-top: 8px;
   padding: 4px 10px 4px 4px;
   border-radius: 999px;
   background: var(--gold-light);
@@ -257,8 +268,9 @@ section[id] {
 
 .hero-callout {
   font-family: var(--serif);
+  font-style: italic;
   font-weight: 600;
-  font-size: 19px;
+  font-size: 20px;
   color: var(--black);
   margin: 28px auto 32px;
   max-width: 620px;
@@ -346,6 +358,13 @@ section[id] {
   margin-bottom: 48px;
 }
 
+.action-lede {
+  text-align: center;
+  color: var(--ink-soft);
+  max-width: 620px;
+  margin: -24px auto 48px;
+}
+
 .action-card {
   padding: 36px 0;
   border-top: 1px solid var(--cream-deep);
@@ -381,12 +400,17 @@ section[id] {
   margin-right: 2px;
 }
 
+.action-lead {
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
 .action-body h3 {
   font-family: var(--sans);
   font-size: 17px;
   font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  text-transform: none;
   color: var(--gold-deep);
   margin-bottom: 12px;
 }
