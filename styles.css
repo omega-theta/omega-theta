@@ -488,13 +488,6 @@ section[id] {
 
 .closing p { color: var(--ink-soft); }
 
-.closing-ask {
-  font-family: var(--serif);
-  font-size: 19px;
-  font-weight: 600;
-  color: var(--black);
-  margin-bottom: 32px;
-}
 
 /* ---------- Gallery ---------- */
 
@@ -572,7 +565,7 @@ section[id] {
 /* ---------- Archive (historical photos) ---------- */
 
 .archive-grid {
-  margin-top: 56px;
+  margin-top: 80px;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 32px;
@@ -687,6 +680,7 @@ section[id] {
   margin-left: auto;
   margin-right: auto;
   line-height: 1.5;
+  text-align: center;
 }
 
 /* ---------- Mobile tightening ---------- */
