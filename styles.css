@@ -231,6 +231,14 @@ section[id] {
   margin-bottom: 24px;
 }
 
+.hero-sub {
+  display: inline-block;
+  color: var(--gold-deep);
+  font-size: 0.55em;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
 .hero-lede {
   font-size: 17px;
   color: var(--ink-soft);
