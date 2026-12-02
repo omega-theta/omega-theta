@@ -357,6 +357,15 @@ section[id] {
 
 .legacy-frame img { filter: sepia(0.35) contrast(1.02); }
 
+.legacy-frame-photo-top { object-position: center 20%; }
+
+.legacy-frame img.legacy-frame-icon {
+  filter: none;
+  object-fit: contain;
+  padding: 42px;
+  background: var(--white);
+}
+
 .legacy-frame-placeholder {
   display: flex;
   align-items: center;
@@ -366,8 +375,6 @@ section[id] {
   font-weight: 700;
   color: var(--gold-deep);
 }
-
-.legacy-frame-you { font-size: 40px; color: var(--gold); }
 
 .legacy-frame-tilt-a { transform: rotate(-4deg); }
 .legacy-frame-tilt-b { transform: rotate(3deg); }
@@ -895,6 +902,7 @@ section[id] {
   .legacy-frame { width: 108px; }
   .legacy-frame img,
   .legacy-frame-placeholder { width: 108px; height: 140px; }
+  .legacy-frame img.legacy-frame-icon { padding: 32px; }
 
   .action { padding: 48px 0; }
   .section-title { margin-bottom: 32px; }
