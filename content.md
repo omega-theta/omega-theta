@@ -57,6 +57,15 @@ for these planned improvements. Alumnae support will help care for the home
 where so many Thetas have found sisterhood, friendship, and belonging&mdash;and
 ensure that experience continues for the women who come next.
 
+# ACTION_1_BUTTON
+Donate to the Facility Improvement Fund
+
+# ACTION_1_FINEPRINT_1
+Contributions go directly to the Facility Corporation Board and are not tax-deductible.
+
+# ACTION_1_FINEPRINT_2
+To donate by check or discuss alumnae dedication opportunities at the facility, contact the Facility Corporation Board at <a href="mailto:omegathetafcbtreasurer@gmail.com">omegathetafcbtreasurer@gmail.com</a>.
+
 # ACTION_2_LEAD
 Invest in Our Collegians
 
@@ -75,6 +84,24 @@ Alumnae can help bridge that gap by donating supplies, sponsoring an event,
 sharing a professional connection, or volunteering your time to make an
 immediate impact on our collegians.
 
+# ACTION_2_LIST_1_LINK
+Sisterhood Amazon Wishlist
+
+# ACTION_2_LIST_2_LINK
+Recruitment Amazon Wishlist
+
+# ACTION_2_LIST_3
+Sponsor a sisterhood event, meal, or recruitment experience
+
+# ACTION_2_LIST_4
+Host a branding, marketing, or conversation workshop for recruitment
+
+# ACTION_2_LIST_5
+Connect us with brands interested in sponsoring collegiate events
+
+# ACTION_2_BUTTON
+Volunteer or Sponsor
+
 # ACTION_3_LEAD
 Open Doors
 
@@ -84,6 +111,15 @@ share your time, experience, and connections
 # ACTION_3_BODY
 One introduction, internship, mentorship, or career conversation can make a
 lasting impact.
+
+# ACTION_3_LIST_1
+Have internships or post-grad opportunities? Submit opportunities below.
+
+# ACTION_3_LIST_2
+Have advice for our active members? Host a career panel or industry networking event, virtual or in-person.
+
+# ACTION_3_BUTTON
+Share an Opportunity
 
 # ACTION_4_LEAD
 Volunteer
@@ -95,6 +131,12 @@ help guide our chapter forward
 Omega needs alumnae who are willing to invest their time and expertise in
 securing our chapter's future. Whether you can commit to ongoing involvement or
 simply attend a meeting and learn more, your participation matters.
+
+# ACTION_4_LIST_1
+<strong>Facility Corporation Board:</strong> Join our alumnae-led Facility Corporation Board or attend our monthly virtual meetings to learn more about how you can help support Omega's facility and financial sustainability. Contact Belle Brzezienski at <a href="mailto:omegathetafcbpresident@gmail.com">omegathetafcbpresident@gmail.com</a>.
+
+# ACTION_4_LIST_2
+<strong>Omega Advisory Board:</strong> Volunteer your time, experience, and mentorship to support our collegiate members and chapter operations. Contact Marissa Vessels Barnes at <a href="mailto:omegathetafacilityadvisor@gmail.com">omegathetafacilityadvisor@gmail.com</a>.
 
 # EVENT_EYEBROW
 Join us January 16, 2027
@@ -161,7 +203,7 @@ Frequently Asked Questions
 Why are donations going to the Facility Improvement Fund?
 
 # FAQ_1_A
-The Omega college chapter, Advisory Board, and Facility Corporation Board have a strong working relationship and are aligned that investing in the chapter facility is essential to Omega's long-term future.<br><br>
+The Omega college chapter, Advisory Board, and Facility Corporation Board have a strong working relationship and are aligned that investing in the chapter facility is essential to Omega's long-term future. Together, have considered <em>many</em> options and believe this is the right next step.<br><br>
 
 Like many collegiate chapters, Omega has faced rising operating costs and declining revenue as chapter membership has decreased. Our 70-person home carries significant fixed expenses, including employee salaries, utilities, food, and ongoing maintenance. With fewer members contributing to room and board revenue, it has become increasingly difficult for the chapter to cover these expenses.<br><br>
 
@@ -171,7 +213,7 @@ Over the past several years, the FCB has generously provided financial support t
 Why are donations not tax-deductible?
 
 # FAQ_2_A
-Kappa Alpha Theta - Omega Chapter and the Omega Facility Corporation Board are 501(c)7 orgnizations. As social clubs, any donations are not tax-deductible.
+Kappa Alpha Theta’s Omega Chapter and the Omega Facility Corporation are organized as 501(c)(7) social clubs. Contributions to 501(c)(7) organizations are generally not tax-deductible as charitable donations. We encourage donors to consult their tax advisor with questions about their individual circumstances.
 
 # FAQ_3_Q
 What's the difference between the Facility Corporation Board and the Advisory Board?

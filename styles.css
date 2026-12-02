@@ -354,12 +354,6 @@ section[id] {
   border-top: none;
 }
 
-.kite-icon {
-  width: 38px;
-  height: 52px;
-  color: var(--gold);
-  margin-bottom: 18px;
-}
 
 .story-quote {
   font-family: var(--serif);
@@ -818,7 +812,6 @@ section[id] {
   .story { padding: 44px 0; }
   .story-ornament-top { padding-top: 0; margin-top: 0; }
   .story-quote-sub { font-size: 16px; }
-  .kite-icon { display: none; }
 
   .action { padding: 48px 0; }
   .section-title { margin-bottom: 32px; }
