@@ -1,0 +1,189 @@
+HOW TO USE THIS FILE
+=====================
+Edit the text under any "# KEY" line below, save the file, and refresh the
+website — your changes will appear automatically. Don't rename or delete
+the "# KEY" lines themselves, just edit the text underneath each one.
+
+You can use simple HTML if you want, like <strong>bold</strong> or <br>
+for a line break, but plain text works fine too.
+
+If something looks broken after an edit, just undo your change and
+refresh — the site will always fall back to its last working text if this
+file is ever missing or has a typo in a "# KEY" line.
+=====================
+
+# HERO_HEADLINE
+Omega Theta needs you.
+
+# HERO_SUBHEAD
+Help protect the sisterhood we've built at Cal.
+
+# HERO_LEDE_1
+Omega Theta is at a pivotal moment in securing its future at UC Berkeley. Recent
+financial challenges have placed increased pressure on our collegiate chapter's
+ability to recruit, sustain operations, and provide the sisterhood experience our
+members deserve.
+
+# HERO_LEDE_2
+Over the past several months, Omega has taken meaningful steps
+to address these challenges, including engaging Kappa Alpha Theta Headquarters,
+activating our Advisory Board, and receiving financial support from our
+alumnae-led Facility Corporation Board. While these efforts represent important
+progress, additional immediate action and a collective commitment to long-term
+sustainability are essential to ensuring Omega's continued presence at Cal.
+
+# HERO_CALLOUT
+Omega's story isn't over. But we need you to help us write its next chapter.
+
+# ACTION_TITLE
+135 years of sisterhood at Cal.<br>Worth preserving for generations to come.
+
+# ACTION_LEDE
+Our collegiate members deserve the opportunity to experience the friendships,
+leadership, traditions, and lifelong connections that Omega has given generations
+of Thetas. Here's how you can help.
+
+# ACTION_1_LEAD
+Make a Donation
+
+# ACTION_1_EXPLAINER
+help preserve Omega's home at Cal
+
+# ACTION_1_BODY
+Our historic facility needs important exterior improvements to preserve it for
+the future. In recent years, the Facility Corporation Board has prioritized over $100,000 in
+financial support for our collegiate chapter, leaving fewer resources available
+for these planned improvements. Alumnae support will help care for the home
+where so many Thetas have found sisterhood, friendship, and belonging&mdash;and
+ensure that experience continues for the women who come next.
+
+# ACTION_2_LEAD
+Invest in Our Collegians
+
+# ACTION_2_EXPLAINER
+support sisterhood & recruitment
+
+# ACTION_2_BODY_1
+Collegiate members need the resources, preparation, and confidence to show
+potential new members what makes Omega Theta special. Financial constraints have
+limited our ability to provide the programming, supplies, and experiences that
+foster connection and bring the Theta experience
+to life.
+
+# ACTION_2_BODY_2
+Alumnae can help bridge that gap by donating supplies, sponsoring an event,
+sharing a professional connection, or volunteering your time to make an
+immediate impact on our collegians.
+
+# ACTION_3_LEAD
+Open Doors
+
+# ACTION_3_EXPLAINER
+share your time, experience, and connections
+
+# ACTION_3_BODY
+One introduction, internship, mentorship, or career conversation can make a
+lasting impact.
+
+# ACTION_4_LEAD
+Volunteer
+
+# ACTION_4_EXPLAINER
+help guide our chapter forward
+
+# ACTION_4_BODY
+Omega needs alumnae who are willing to invest their time and expertise in
+securing our chapter's future. Whether you can commit to ongoing involvement or
+simply attend a meeting and learn more, your participation matters.
+
+# EVENT_EYEBROW
+Join us January 16, 2027
+
+# EVENT_HEADLINE
+Come back to Omega for a fireside chat.
+
+# EVENT_BODY_1
+Join us at the Omega facility in Berkeley on January 16, 2027, for an alumnae
+gathering and candid conversation about Omega's future. Reconnect with sisters,
+celebrate the legacy we've built together, hear about the challenges and
+opportunities ahead, and discover how you can help shape the next chapter.
+
+# EVENT_BODY_2
+Whether you join us in person or virtually, we hope you'll be there.
+
+# EVENT_META
+2723 Durant Avenue, Berkeley &nbsp;|&nbsp; In-person + virtual participation
+
+# STORY_QUOTE_1
+A legacy rooted in sisterhood.
+
+# STORY_QUOTE_2
+Carried forward by those who come next.
+
+# STORY_P1
+Since 1890, Omega Theta has been part of the UC Berkeley community, becoming the
+second sorority established on campus. For 135 years, generations of Thetas have
+built lifelong friendships, shaped the Berkeley community, and made their mark
+far beyond the walls of our chapter house.
+
+# STORY_P2
+Our legacy includes trailblazers like Julia Morgan, the
+pioneering architect who designed our historic home and went on to design some
+of California's most iconic buildings, including Hearst Castle. Omega alumnae
+have excelled in fields ranging from architecture and design to athletics,
+public service, and beyond.
+
+# STORY_P3
+That legacy continues today. Omega collegians are conducting research, leading
+campus organizations, serving their communities, competing in athletics, and
+pursuing ambitious academic and professional goals. They are building the next
+generation of Omega's legacy right now.
+
+# STORY_P4
+Our historic home remains independently owned and stewarded by our alumnae-led
+Facility Corporation Board, which continues to provide significant financial
+support to our collegiate chapter. We are fortunate to have a 135-year legacy, a
+historic home, a lineage of accomplished alumnae, and an extraordinary network
+of women who believe in Omega.
+
+# STORY_P5
+The next chapter is ours to write. Together, we can ensure that the
+friendships, opportunities, leadership, and sisterhood that shaped generations
+of Thetas are here for generations to come.
+
+# CLOSING_HEADLINE
+If Omega made a difference in your life, consider making a difference in hers.
+
+# FAQ_TITLE
+Frequently Asked Questions
+
+# FAQ_1_Q
+Why is Omega facing financial challenges?
+
+# FAQ_1_A
+Like many collegiate chapters, Omega has faced rising costs and reduced revenue, which has limited the chapter's ability to recruit, operate, and maintain its historic home without additional support.
+
+# FAQ_2_Q
+Why are donations not tax-deductible?
+
+# FAQ_2_A
+Kappa Alpha Theta - Omega Chapter and the Omega Facility Corporation Board are 501(c)7 orgnizations. As social clubs, any donations are not tax-deductible.
+
+# FAQ_3_Q
+What's the difference between the Facility Corporation Board and the Advisory Board?
+
+# FAQ_3_A
+The Facility Corporation Board is an alumnae-led group that owns and stewards Omega's chapter house. The Advisory Board is a separate alumnae-led group that mentors and supports the collegiate chapter's operations.
+
+# FAQ_4_Q
+Who can I contact with questions?
+
+# FAQ_4_A
+Reach the Facility Corporation Board at omegathetafcbpresident@gmail.com or the Advisory Board at omegathetafacilityadvisor@gmail.com.
+
+# SHARE_HEADLINE
+Help us reach more Omega sisters.
+
+# SHARE_BODY
+Forward this page to a sister, reconnect with an alumna, or help spread the word.
+Every voice, every connection, and every act of support matters.
