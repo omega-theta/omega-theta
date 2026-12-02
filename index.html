@@ -568,10 +568,16 @@
   (function () {
     var items = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
 
-    function closeItem(item) {
+    function closeItem(item, instant) {
+      var answer = item.querySelector('.faq-answer');
+      if (instant) answer.style.transition = 'none';
       item.classList.remove('open');
       item.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
-      item.querySelector('.faq-answer').style.maxHeight = '0px';
+      answer.style.maxHeight = '0px';
+      if (instant) {
+        answer.offsetHeight; // force reflow so the instant close takes effect now
+        answer.style.transition = '';
+      }
     }
 
     items.forEach(function (item) {
@@ -579,9 +585,17 @@
       var answer = item.querySelector('.faq-answer');
       btn.addEventListener('click', function () {
         var isOpen = item.classList.contains('open');
+        var beforeTop = btn.getBoundingClientRect().top;
+
         items.forEach(function (other) {
-          if (other !== item) closeItem(other);
+          if (other !== item) closeItem(other, true);
         });
+
+        var afterTop = btn.getBoundingClientRect().top;
+        if (afterTop !== beforeTop) {
+          window.scrollBy({ top: afterTop - beforeTop, behavior: 'instant' });
+        }
+
         if (isOpen) {
           closeItem(item);
         } else {

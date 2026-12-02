@@ -207,7 +207,7 @@ Frequently Asked Questions
 Why are donations going to the Facility Improvement Fund?
 
 # FAQ_1_A
-The Omega college chapter, Advisory Board, and Facility Corporation Board have a strong working relationship and are aligned that investing in the chapter facility is essential to Omega's long-term future. Together, have considered <em>many</em> options and believe this is the right next step.<br><br>
+The Omega college chapter, Advisory Board, and Facility Corporation Board have a strong working relationship and are aligned that investing in the chapter facility is essential to Omega's long-term future. Together, we have considered <em>many</em> options and believe this is the right next step.<br><br>
 
 Like many collegiate chapters, Omega has faced rising operating costs and declining revenue as chapter membership has decreased. Our 70-person home carries significant fixed expenses, including employee salaries, utilities, food, and ongoing maintenance. With fewer members contributing to room and board revenue, it has become increasingly difficult for the chapter to cover these expenses.<br><br>
 
