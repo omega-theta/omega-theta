@@ -91,6 +91,12 @@ section[id] {
   text-transform: uppercase;
   color: var(--gold-deep);
   white-space: nowrap;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.wordmark:hover {
+  color: var(--black);
 }
 
 .site-nav a {
