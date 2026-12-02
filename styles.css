@@ -390,7 +390,7 @@ section[id] {
 .action-body h3 {
   font-family: var(--sans);
   font-size: 17px;
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: 0.02em;
   text-transform: none;
   color: var(--gold-deep);
