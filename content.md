@@ -158,10 +158,14 @@ If Omega made a difference in your life, consider making a difference in hers.
 Frequently Asked Questions
 
 # FAQ_1_Q
-Why is Omega facing financial challenges?
+Why are donations going to the Facility Improvement Fund?
 
 # FAQ_1_A
-Like many collegiate chapters, Omega has faced rising costs and reduced revenue, which has limited the chapter's ability to recruit, operate, and maintain its historic home without additional support.
+The Omega college chapter, Advisory Board, and Facility Corporation Board have a strong working relationship and are aligned that investing in the chapter facility is essential to Omega's long-term future.<br><br>
+
+Like many collegiate chapters, Omega has faced rising operating costs and declining revenue as chapter membership has decreased. Our 70-person home carries significant fixed expenses, including employee salaries, utilities, food, and ongoing maintenance. With fewer members contributing to room and board revenue, it has become increasingly difficult for the chapter to cover these expenses.<br><br>
+
+Over the past several years, the FCB has generously provided financial support to help keep the chapter financially stable and ensure its continued operations. While this support has been critical, it has also drawn down reserves that would otherwise be available for necessary capital improvements. The Facility Improvement Fund will help address these deferred needs and ensure Omega has a safe, well-maintained home that can support generations of future members.
 
 # FAQ_2_Q
 Why are donations not tax-deductible?
@@ -179,7 +183,9 @@ The Facility Corporation Board is an alumnae-led group that owns and stewards Om
 Who can I contact with questions?
 
 # FAQ_4_A
-Reach the Facility Corporation Board at omegathetafcbpresident@gmail.com or the Advisory Board at omegathetafacilityadvisor@gmail.com.
+FCB President: Belle - omegathetafcbpresident@gmail.com<br>
+Advisory Baord Chair: Marissa - omegathetafacilityadvisor@gmail.com<br>
+Omega Chapter President: CeCe - omegathetaceo@gmail.com
 
 # SHARE_HEADLINE
 Help us reach more Omega sisters.

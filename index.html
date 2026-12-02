@@ -570,10 +570,12 @@
 
   (function () {
     document.querySelectorAll('.faq-question').forEach(function (btn) {
+      var answer = btn.closest('.faq-item').querySelector('.faq-answer');
       btn.addEventListener('click', function () {
         var item = btn.closest('.faq-item');
         var isOpen = item.classList.toggle('open');
         btn.setAttribute('aria-expanded', String(isOpen));
+        answer.style.maxHeight = isOpen ? answer.scrollHeight + 'px' : '0px';
       });
     });
   })();

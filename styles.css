@@ -742,10 +742,6 @@ section[id] {
   transition: max-height 0.3s ease;
 }
 
-.faq-item.open .faq-answer {
-  max-height: 400px;
-}
-
 .faq-answer p {
   color: var(--ink-soft);
   margin: 0 4px 22px;
