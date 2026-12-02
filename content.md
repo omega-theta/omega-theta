@@ -140,7 +140,7 @@ simply attend a meeting and learn more, your participation matters.
 <strong>Facility Corporation Board:</strong> Join our alumnae-led Facility Corporation Board or attend our monthly virtual meetings to learn more about how you can help support Omega's facility and financial sustainability. Contact Belle Brzezienski at <a href="mailto:omegathetafcbpresident@gmail.com">omegathetafcbpresident@gmail.com</a>.
 
 # ACTION_4_LIST_2
-<strong>Omega Advisory Board:</strong> Volunteer your time, experience, and mentorship to support our collegiate members and chapter operations. Contact Marissa Vessels Barnes at <a href="mailto:omegathetafacilityadvisor@gmail.com">omegathetafacilityadvisor@gmail.com</a>.
+<strong>Omega Advisory Board:</strong> Volunteer your time, experience, and mentorship to support our collegiate members and chapter operations. Contact Marissa Vessels Barnes at <a href="mailto:omegathetaadvisoryboardchair@gmail.com">omegathetaadvisoryboardchair@gmail.com</a>.
 
 # EVENT_EYEBROW
 Join us January 16, 2027
@@ -229,9 +229,9 @@ The Facility Corporation Board is an alumnae-led group that owns and stewards Om
 Who can I contact with questions?
 
 # FAQ_4_A
-FCB President: Belle - omegathetafcbpresident@gmail.com<br>
-Advisory Baord Chair: Marissa - omegathetafacilityadvisor@gmail.com<br>
-Omega Chapter President: CeCe - omegathetaceo@gmail.com
+FCB President: Belle Brzezienski - omegathetafcbpresident@gmail.com<br>
+Advisory Baord Chair: Marissa Vessels Barnes - omegaadvisoryboardchair@gmail.com<br>
+Omega Chapter 2027 President: Cece Hammond - omegathetaceo@gmail.com
 
 # SHARE_HEADLINE
 Help us reach more Omega sisters.
