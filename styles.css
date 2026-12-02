@@ -417,18 +417,17 @@ section[id] {
 
 @media (max-width: 560px) {
   .action-card {
-    justify-items: center;
-    text-align: center;
+    text-align: left;
   }
   .action-content {
     flex-direction: column;
     gap: 24px;
+    align-items: stretch;
   }
   .action-photo { width: 100%; }
   .action-photo img { height: 220px; }
   .action-list {
     text-align: left;
-    display: inline-block;
   }
 }
 
@@ -697,6 +696,16 @@ section[id] {
     width: 100%;
     text-align: center;
     padding: 14px 20px;
+  }
+
+  .hero,
+  .story-ornament,
+  .section-title,
+  .action-lede,
+  .event,
+  .closing,
+  .share {
+    text-align: left;
   }
 }
 
