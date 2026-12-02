@@ -166,8 +166,8 @@ Carried forward by those who come next.
 
 # STORY_P1
 Since 1890, Omega Theta has been part of the UC Berkeley community, becoming the
-second sorority established on campus. For 135 years, generations of Thetas have
-built lifelong friendships, shaped the Berkeley community, and made their mark
+second sorority established on campus and the 27th Theta chapter overall. For 135 years, generations of Thetas have
+built lifelong friendships and made their mark
 far beyond the walls of our chapter house.
 
 # STORY_P2
