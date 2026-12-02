@@ -585,13 +585,12 @@ section[id] {
 /* ---------- Archive (historical photos) ---------- */
 
 .archive-grid {
-  margin-top: 80px;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 32px;
   padding: 24px 28px 8px;
   max-width: 1040px;
-  margin: 0 auto;
+  margin: 80px auto 0;
 }
 
 .archive-card {
