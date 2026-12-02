@@ -233,6 +233,18 @@ FCB President: Belle Brzezienski - omegathetafcbpresident@gmail.com<br>
 Advisory Board Chair: Marissa Vessels Barnes - omegathetaadvisoryboardchair@gmail.com<br>
 Omega Chapter 2027 President: Cece Hammond - omegathetaceo@gmail.com
 
+# FAQ_5_Q
+What happens if we don't meet our fundraising goal?
+
+# FAQ_5_A
+The Facility Corporation Board is committed to supporting Omega and using its available reserves to help sustain the chapter. However, these resources are finite, and we must establish a more sustainable financial position by the end of the Spring 2027 semester.<br><br>
+
+If we are unable to make meaningful progress, we may need to consider difficult decisions about the future of our facility and how Omega operates. These options could fundamentally change the collegiate experience and place additional financial pressure on our members.<br><br>
+
+We believe the best path forward is one that preserves our home, protects the collegiate experience, and ensures future generations have the opportunity to experience the sisterhood that has defined Omega for 135 years. That is why alumnae support is so critical right now.<br><br>
+
+We'll discuss the chapter's financial circumstances, the decisions ahead, and the potential paths forward in greater detail during our January 16 meeting.
+
 # SHARE_HEADLINE
 Help us reach more Omega sisters.
 
