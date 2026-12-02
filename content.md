@@ -85,7 +85,7 @@ potential partners, your contribution can make an immediate difference in
 the collegiate experience.
 
 # ACTION_2_LIST_1
-<strong>Give what we need.</strong> Shop our <a href="https://www.amazon.com" class="btn-placeholder" data-placeholder="sisterhood-wishlist" target="_blank" rel="noopener">Sisterhood Amazon Wishlist</a> or <a href="https://www.amazon.com" class="btn-placeholder" data-placeholder="recruitment-wishlist" target="_blank" rel="noopener">Recruitment Amazon Wishlist</a>.
+<strong>Give what we need.</strong> Shop our <a href="https://www.amazon.com" target="_blank" rel="noopener">Sisterhood Amazon Wishlist</a> or <a href="https://www.amazon.com" target="_blank" rel="noopener">Recruitment Amazon Wishlist</a>.
 
 # ACTION_2_LIST_2
 <strong>Create meaningful experiences.</strong> Sponsor a sisterhood event, meal, or recruitment experience.
@@ -120,9 +120,6 @@ generation of Theta women.
 <strong>Share your expertise.</strong> Host a career panel, lead a professional development workshop, or speak about your industry, virtually or in person.
 
 # ACTION_3_LIST_4
-<strong>Make an introduction.</strong> Connect active members with alumnae, professionals, or organizations that could help them explore career paths and build their networks.
-
-# ACTION_3_LIST_5
 <strong>Support chapter programming.</strong> Volunteer your time or professional expertise to help with recruitment, leadership development, financial literacy, or other chapter initiatives.
 
 # ACTION_3_BUTTON

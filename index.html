@@ -39,44 +39,7 @@
     <div class="wrap hero-inner">
       <h1><span data-key="HERO_HEADLINE">Omega Theta needs you.</span><br><span class="hero-sub" data-key="HERO_SUBHEAD">Help protect the sisterhood we've built at Cal.</span></h1>
       <figure class="hero-photo-wrap">
-        <div class="polaroid-stack">
-          <div class="polaroid active" style="--rot: -3deg;">
-            <img src="images/bid-day-group.jpg" alt="Omega collegiate members celebrating Bid Day outside the chapter house">
-          </div>
-          <div class="polaroid" style="--rot: 4deg;">
-            <img src="images/chapter-hero.jpg" alt="Omega collegiate members gathered outside the chapter house">
-          </div>
-          <div class="polaroid" style="--rot: -5deg;">
-            <img src="images/grad-seniors.jpg" alt="Graduating Omega seniors in Theta stoles on the steps of UC Berkeley's Doe Library">
-          </div>
-          <div class="polaroid" style="--rot: 3deg;">
-            <img src="images/football-game.jpg" alt="Omega members cheering at a Cal football game">
-          </div>
-          <div class="polaroid" style="--rot: -2deg;">
-            <img src="images/alumnae-welcome.jpg" alt="Omega alumnae gathered under a Welcome to Theta banner">
-          </div>
-          <div class="polaroid" style="--rot: 5deg;">
-            <img src="images/pumpkin-patch.jpg" alt="Omega sisters at a pumpkin patch">
-          </div>
-          <div class="polaroid" style="--rot: -4deg;">
-            <img src="images/cal-bears-banner.jpg" alt="Omega members in front of a Cal Bears Big Game banner">
-          </div>
-          <div class="polaroid" style="--rot: 2deg;">
-            <img src="images/theta-tshirts.jpg" alt="Kappa Alpha Theta UC Berkeley Panhellenic t-shirts">
-          </div>
-          <div class="polaroid" style="--rot: -6deg;">
-            <img src="images/enfermeras-service.jpg" alt="Omega members painting a community service mural">
-          </div>
-          <div class="polaroid" style="--rot: 6deg;">
-            <img src="images/grad-seniors-house.jpg" alt="Graduating Omega seniors in gold stoles in front of the chapter house">
-          </div>
-          <div class="polaroid" style="--rot: -3deg;">
-            <img src="images/bid-day-cake.jpg" alt="Omega members celebrating Bid Day with a cake">
-          </div>
-          <div class="polaroid" style="--rot: 4deg;">
-            <img src="images/alumnae-event.jpg" alt="Omega alumnae gathered together at a recent chapter event">
-          </div>
-        </div>
+        <img src="images/bid-day-group.jpg" alt="Omega collegiate members celebrating Bid Day outside the chapter house" class="hero-photo">
       </figure>
       <p class="hero-lede" data-key="HERO_LEDE_1">
         Omega Theta is at a pivotal moment in securing its future at UC Berkeley. Recent
@@ -153,7 +116,7 @@
               the collegiate experience.
             </p>
             <ul class="action-list">
-              <li data-key="ACTION_2_LIST_1"><strong>Give what we need.</strong> Shop our <a href="https://www.amazon.com" class="btn-placeholder" data-placeholder="sisterhood-wishlist" target="_blank" rel="noopener">Sisterhood Amazon Wishlist</a> or <a href="https://www.amazon.com" class="btn-placeholder" data-placeholder="recruitment-wishlist" target="_blank" rel="noopener">Recruitment Amazon Wishlist</a>.</li>
+              <li data-key="ACTION_2_LIST_1"><strong>Give what we need.</strong> Shop our <a href="https://www.amazon.com" target="_blank" rel="noopener">Sisterhood Amazon Wishlist</a> or <a href="https://www.amazon.com" target="_blank" rel="noopener">Recruitment Amazon Wishlist</a>.</li>
               <li data-key="ACTION_2_LIST_2"><strong>Create meaningful experiences.</strong> Sponsor a sisterhood event, meal, or recruitment experience.</li>
               <li data-key="ACTION_2_LIST_3"><strong>Share your expertise.</strong> Lead a branding, marketing, or conversation workshop to help members prepare for recruitment.</li>
               <li data-key="ACTION_2_LIST_4"><strong>Bring new partners to the table.</strong> Connect us with brands and businesses interested in sponsoring collegiate events or supporting our chapter.</li>
@@ -180,7 +143,6 @@
               <li data-key="ACTION_3_LIST_2"><strong>Mentor a member.</strong> Offer career advice, resume reviews, interview preparation, or one-on-one mentorship.</li>
               <li data-key="ACTION_3_LIST_3"><strong>Share your expertise.</strong> Host a career panel, lead a professional development workshop, or speak about your industry, virtually or in person.</li>
               <li data-key="ACTION_3_LIST_4"><strong>Make an introduction.</strong> Connect active members with alumnae, professionals, or organizations that could help them explore career paths and build their networks.</li>
-              <li data-key="ACTION_3_LIST_5"><strong>Support chapter programming.</strong> Volunteer your time or professional expertise to help with recruitment, leadership development, financial literacy, or other chapter initiatives.</li>
             </ul>
             <a href="https://docs.google.com/forms/d/e/1FAIpQLSdfE5OQKJTEfVa7tn9Okrhexp9EAKHPgU9ZrSTpgyFtTKf3Bw/viewform" class="btn btn-secondary" target="_blank" rel="noopener" data-key="ACTION_3_BUTTON">
               Share an Opportunity
@@ -486,27 +448,6 @@
   });
 
   (function () {
-    var stack = document.querySelector('.polaroid-stack');
-    if (!stack) return;
-    var cards = Array.prototype.slice.call(stack.querySelectorAll('.polaroid'));
-    if (cards.length < 2) return;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-
-    var order = cards.map(function (_, i) { return i; });
-    for (var i = order.length - 1; i > 0; i--) {
-      var j = Math.floor(Math.random() * (i + 1));
-      var t = order[i]; order[i] = order[j]; order[j] = t;
-    }
-
-    var pos = 0;
-    setInterval(function () {
-      cards[order[pos]].classList.remove('active');
-      pos = (pos + 1) % order.length;
-      cards[order[pos]].classList.add('active');
-    }, 2800);
-  })();
-
-  (function () {
     var toggle = document.getElementById('nav-toggle');
     var nav = document.getElementById('site-nav');
     if (!toggle || !nav) return;
@@ -625,13 +566,29 @@
   })();
 
   (function () {
-    document.querySelectorAll('.faq-question').forEach(function (btn) {
-      var answer = btn.closest('.faq-item').querySelector('.faq-answer');
+    var items = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+
+    function closeItem(item) {
+      item.classList.remove('open');
+      item.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+      item.querySelector('.faq-answer').style.maxHeight = '0px';
+    }
+
+    items.forEach(function (item) {
+      var btn = item.querySelector('.faq-question');
+      var answer = item.querySelector('.faq-answer');
       btn.addEventListener('click', function () {
-        var item = btn.closest('.faq-item');
-        var isOpen = item.classList.toggle('open');
-        btn.setAttribute('aria-expanded', String(isOpen));
-        answer.style.maxHeight = isOpen ? answer.scrollHeight + 'px' : '0px';
+        var isOpen = item.classList.contains('open');
+        items.forEach(function (other) {
+          if (other !== item) closeItem(other);
+        });
+        if (isOpen) {
+          closeItem(item);
+        } else {
+          item.classList.add('open');
+          btn.setAttribute('aria-expanded', 'true');
+          answer.style.maxHeight = answer.scrollHeight + 'px';
+        }
       });
     });
   })();
