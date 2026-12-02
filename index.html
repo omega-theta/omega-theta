@@ -520,9 +520,9 @@ We'll discuss the chapter's financial circumstances, the decisions ahead, and th
     function wrapIfNeeded() {
       var half = track.scrollWidth / 2;
       if (marquee.scrollLeft >= half) {
-        marquee.scrollLeft -= half;
+        marquee.scrollTo({ left: marquee.scrollLeft - half, behavior: 'instant' });
       } else if (marquee.scrollLeft <= 0) {
-        marquee.scrollLeft += half;
+        marquee.scrollTo({ left: marquee.scrollLeft + half, behavior: 'instant' });
       }
     }
 
@@ -543,7 +543,7 @@ We'll discuss the chapter's financial circumstances, the decisions ahead, and th
         driftRemainder += speed;
         var wholePixels = Math.floor(driftRemainder);
         if (wholePixels >= 1) {
-          marquee.scrollLeft += wholePixels;
+          marquee.scrollTo({ left: marquee.scrollLeft + wholePixels, behavior: 'instant' });
           driftRemainder -= wholePixels;
         }
       }
