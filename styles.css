@@ -647,6 +647,31 @@ section[id] {
   margin: 0 auto 24px;
 }
 
+/* ---------- RSVP form ---------- */
+
+.rsvp-form-section {
+  background: var(--white);
+  padding: 56px 0 72px;
+}
+
+.rsvp-form-wrap {
+  max-width: 680px;
+  display: flex;
+  justify-content: center;
+}
+
+.rsvp-form-wrap iframe {
+  width: 100%;
+  max-width: 640px;
+  height: 2408px;
+  border: none;
+}
+
+@media (max-width: 600px) {
+  .rsvp-form-section { padding: 40px 0 48px; }
+  .rsvp-form-wrap iframe { height: 2600px; }
+}
+
 /* ---------- FAQ ---------- */
 
 .faq {

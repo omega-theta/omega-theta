@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RSVP | Keep Omega Theta at Cal</title>
+<meta name="description" content="RSVP for Omega Theta's alumnae gathering and fireside chat about the chapter's future.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="/" class="wordmark">Omega Theta at UC Berkeley</a>
+    <nav class="site-nav" id="site-nav">
+      <a href="/#action">Take Action</a>
+      <a href="/#event">Alumnae Event</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/#story">Our Story</a>
+      <a href="/#share">Share with a Sister</a>
+      <a href="https://gofund.me/60b8bd993" class="btn nav-donate" target="_blank" rel="noopener">Donate Now</a>
+    </nav>
+    <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <line x1="3" y1="6" x2="21" y2="6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <line x1="3" y1="12" x2="21" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <line x1="3" y1="18" x2="21" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="event">
+    <div class="wrap event-inner">
+      <p class="eyebrow eyebrow-light">Join us January 16, 2027</p>
+      <h2>RSVP for our fireside chat.</h2>
+      <p>
+        Join us at the chapter house in Berkeley for an alumnae gathering and candid
+        conversation about where Omega stands, what's ahead, and how we can move
+        forward together. In-person and virtual participation will be available.
+      </p>
+      <p>
+        RSVPs are highly encouraged to help us get an accurate headcount for refreshments.
+      </p>
+      <p class="event-meta">2723 Durant Avenue, Berkeley &nbsp;|&nbsp; In-person + virtual participation</p>
+    </div>
+  </section>
+
+  <section class="rsvp-form-section">
+    <div class="wrap rsvp-form-wrap">
+      <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdfE5OQKJTEfVa7tn9Okrhexp9EAKHPgU9ZrSTpgyFtTKf3Bw/viewform?embedded=true" width="640" height="2408" frameborder="0" marginheight="0" marginwidth="0">Loading&hellip;</iframe>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="social-links">
+      <a href="https://www.instagram.com/caltheta" target="_blank" rel="noopener" aria-label="Omega on Instagram" title="Omega on Instagram">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Zm5 3.5A5.5 5.5 0 1 1 6.5 13 5.5 5.5 0 0 1 12 7.5Zm0 2A3.5 3.5 0 1 0 15.5 13 3.5 3.5 0 0 0 12 9.5ZM17.8 6a1.1 1.1 0 1 1-1.1 1.1A1.1 1.1 0 0 1 17.8 6Z"/></svg>
+      </a>
+      <a href="https://www.tiktok.com/@caltheta" target="_blank" rel="noopener" aria-label="Omega on TikTok" title="Omega on TikTok">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 2h-3v13.2a2.8 2.8 0 1 1-2-2.68V9.4a6 6 0 1 0 5 5.92V9.1a7.6 7.6 0 0 0 4.5 1.46V7.4a4.6 4.6 0 0 1-4.5-4.6Z"/></svg>
+      </a>
+    </div>
+    <p>
+      Facility Corporation Board: <a href="mailto:omegathetafcbpresident@gmail.com">omegathetafcbpresident@gmail.com</a>
+      &nbsp;·&nbsp;
+      Advisory Board: <a href="mailto:omegathetaadvisoryboardchair@gmail.com">omegathetaadvisoryboardchair@gmail.com</a>
+    </p>
+    <p class="footer-disclaimer">
+      This site is managed by an independent committee of volunteers and is not
+      affiliated with Kappa Alpha Theta Headquarters. We have received approval from
+      the Facility Housing Corporation to fundraise for the FCB. All donations to the
+      FCB are not tax-deductible.
+    </p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var toggle = document.getElementById('nav-toggle');
+    var nav = document.getElementById('site-nav');
+    if (!toggle || !nav) return;
+
+    function closeNav() {
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+    }
+
+    toggle.addEventListener('click', function () {
+      var isOpen = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(isOpen));
+    });
+
+    nav.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', closeNav);
+    });
+
+    document.addEventListener('click', function (event) {
+      if (!nav.classList.contains('open')) return;
+      if (nav.contains(event.target) || toggle.contains(event.target)) return;
+      closeNav();
+    });
+  })();
+</script>
+
+</body>
+</html>
