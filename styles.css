@@ -697,6 +697,10 @@ section[id] {
   .archive-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
 }
 
+@media (max-width: 600px) {
+  .archive-card:nth-child(n+7) { display: none; }
+}
+
 /* ---------- Share ---------- */
 
 .share {
