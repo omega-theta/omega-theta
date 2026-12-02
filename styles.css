@@ -677,8 +677,8 @@ section[id] {
 
   .story { padding: 44px 0; }
   .story-ornament { padding-top: 28px; margin-top: 32px; }
-  .story-quote { font-size: 20px; }
   .story-quote span { font-size: 16px; }
+  .kite-icon { display: none; }
 
   .action { padding: 48px 0; }
   .section-title { margin-bottom: 32px; }
