@@ -149,13 +149,14 @@ Join us January 16, 2027
 Come back to Omega for a fireside chat.
 
 # EVENT_BODY_1
-Join us at the Omega facility in Berkeley on January 16, 2027, for an alumnae
-gathering and candid conversation about Omega's future. Reconnect with sisters,
-celebrate the legacy we've built together, hear about the challenges and
-opportunities ahead, and discover how you can help shape the next chapter.
+Join us at the chapter house in Berkeley for an alumnae gathering and candid
+conversation about where Omega stands, what's ahead, and how we can move
+forward together. Reconnect with sisters, hear directly from those working to
+secure Omega's future, and be part of this important conversation. In-person
+and virtual participation will be available.
 
 # EVENT_BODY_2
-Whether you join us in person or virtually, we hope you'll be there.
+RSVPs are highly encouraged to help us get an accurate headcount for refreshments.
 
 # EVENT_META
 2723 Durant Avenue, Berkeley &nbsp;|&nbsp; In-person + virtual participation
