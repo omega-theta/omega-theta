@@ -109,14 +109,24 @@ Open Doors
 share your time, experience, and connections
 
 # ACTION_3_BODY
-One introduction, internship, mentorship, or career conversation can make a
-lasting impact.
+You don't have to make a financial contribution to make a meaningful difference.
+Your experience, expertise, and connections can open doors for the next
+generation of Theta women.
 
 # ACTION_3_LIST_1
-Have internships or post-grad opportunities? Submit opportunities below.
+<strong>Create career opportunities.</strong> Share internships, job openings, post-grad opportunities, or introductions to hiring managers in your network.
 
 # ACTION_3_LIST_2
-Have advice for our active members? Host a career panel or industry networking event, virtual or in-person.
+<strong>Mentor a member.</strong> Offer career advice, resume reviews, interview preparation, or one-on-one mentorship.
+
+# ACTION_3_LIST_3
+<strong>Share your expertise.</strong> Host a career panel, lead a professional development workshop, or speak about your industry, virtually or in person.
+
+# ACTION_3_LIST_4
+<strong>Make an introduction.</strong> Connect active members with alumnae, professionals, or organizations that could help them explore career paths and build their networks.
+
+# ACTION_3_LIST_5
+<strong>Support chapter programming.</strong> Volunteer your time or professional expertise to help with recruitment, leadership development, financial literacy, or other chapter initiatives.
 
 # ACTION_3_BUTTON
 Share an Opportunity
