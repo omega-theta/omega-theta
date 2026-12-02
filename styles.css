@@ -187,34 +187,6 @@ section[id] {
   color: var(--black) !important;
 }
 
-.icon-link {
-  display: flex;
-  width: fit-content;
-  align-items: center;
-  gap: 6px;
-  margin-top: 8px;
-  padding: 4px 10px 4px 4px;
-  border-radius: 999px;
-  background: var(--gold-light);
-  color: var(--black) !important;
-  font-size: 13px;
-  font-weight: 600;
-  text-decoration: none;
-  white-space: nowrap;
-  transition: background 0.15s ease;
-}
-
-.icon-link svg {
-  width: 22px;
-  height: 22px;
-  padding: 4px;
-  border-radius: 50%;
-  background: var(--white);
-  fill: currentColor;
-  flex: 0 0 auto;
-}
-
-.icon-link:hover { background: var(--gold); }
 
 .btn-placeholder {
   position: relative;
