@@ -6,7 +6,6 @@
   --gold: #b8923f;
   --gold-deep: #8f6f28;
   --gold-light: #e6d5a8;
-  --sage: #9bab8f;
   --black: #15130f;
   --white: #ffffff;
   --radius: 10px;
@@ -653,62 +652,6 @@ section[id] {
   margin: 0 auto 24px;
 }
 
-/* ---------- Decorative flourishes ---------- */
-
-.section-divider {
-  position: absolute;
-  top: -16px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 32px;
-  height: 32px;
-  background: var(--white);
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--gold);
-}
-
-.divider-icon-kite { width: 15px; height: 21px; }
-.divider-icon-theta { width: 20px; height: 20px; }
-
-.corner-accent {
-  position: absolute;
-  opacity: 0.85;
-  pointer-events: none;
-}
-
-.corner-accent-closing {
-  top: -58px;
-  right: -4px;
-  width: 54px;
-  height: auto;
-  transform: rotate(-16deg);
-}
-
-.photo-pansy-frame {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: -28px;
-  display: flex;
-  align-items: flex-end;
-  justify-content: center;
-  gap: 2px;
-  pointer-events: none;
-  z-index: 1;
-}
-
-.pansy-illustration {
-  width: 48px;
-  height: auto;
-}
-
-.pansy-1 { transform: rotate(-8deg) translateY(4px); }
-.pansy-2 { width: 58px; z-index: 1; }
-.pansy-3 { transform: scaleX(-1) rotate(-8deg) translateY(4px); }
-
 /* ---------- Footer ---------- */
 
 .site-footer {
@@ -808,12 +751,6 @@ section[id] {
   .share {
     text-align: left;
   }
-
-  .corner-accent-closing { width: 42px; top: -44px; right: 0; }
-  .photo-pansy-frame { bottom: -20px; }
-  .pansy-illustration { width: 34px; }
-  .pansy-2 { width: 40px; }
-  .section-divider { width: 26px; height: 26px; top: -13px; }
 }
 
 @media (max-width: 400px) {
