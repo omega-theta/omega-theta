@@ -230,7 +230,7 @@ Who can I contact with questions?
 
 # FAQ_4_A
 FCB President: Belle Brzezienski - omegathetafcbpresident@gmail.com<br>
-Advisory Baord Chair: Marissa Vessels Barnes - omegaadvisoryboardchair@gmail.com<br>
+Advisory Board Chair: Marissa Vessels Barnes - omegathetaadvisoryboardchair@gmail.com<br>
 Omega Chapter 2027 President: Cece Hammond - omegathetaceo@gmail.com
 
 # SHARE_HEADLINE
