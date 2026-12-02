@@ -676,7 +676,7 @@ section[id] {
   .hero-photo { max-height: 260px; }
 
   .story { padding: 44px 0; }
-  .story-ornament { padding-top: 28px; margin-top: 32px; }
+  .story-ornament-top { padding-top: 0; margin-top: 0; }
   .story-quote span { font-size: 16px; }
   .kite-icon { display: none; }
 
