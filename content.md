@@ -84,9 +84,6 @@ sisterhood event, share your professional expertise, or connect us with
 potential partners, your contribution can make an immediate difference in
 the collegiate experience.
 
-# ACTION_2_LIST_1
-<strong>Give what we need.</strong> Shop our <a href="https://www.amazon.com" target="_blank" rel="noopener">Sisterhood Amazon Wishlist</a> or <a href="https://www.amazon.com" target="_blank" rel="noopener">Recruitment Amazon Wishlist</a>.
-
 # ACTION_2_LIST_2
 <strong>Create meaningful experiences.</strong> Sponsor a sisterhood event, meal, or recruitment experience.
 

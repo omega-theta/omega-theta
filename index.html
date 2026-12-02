@@ -116,7 +116,6 @@
               the collegiate experience.
             </p>
             <ul class="action-list">
-              <li data-key="ACTION_2_LIST_1"><strong>Give what we need.</strong> Shop our <a href="https://www.amazon.com" target="_blank" rel="noopener">Sisterhood Amazon Wishlist</a> or <a href="https://www.amazon.com" target="_blank" rel="noopener">Recruitment Amazon Wishlist</a>.</li>
               <li data-key="ACTION_2_LIST_2"><strong>Create meaningful experiences.</strong> Sponsor a sisterhood event, meal, or recruitment experience.</li>
               <li data-key="ACTION_2_LIST_3"><strong>Share your expertise.</strong> Lead a branding, marketing, or conversation workshop to help members prepare for recruitment.</li>
               <li data-key="ACTION_2_LIST_4"><strong>Bring new partners to the table.</strong> Connect us with brands and businesses interested in sponsoring collegiate events or supporting our chapter.</li>
@@ -246,6 +245,12 @@
           <figure>
             <img src="images/pumpkin-patch.jpg" alt="Omega sisters at a pumpkin patch">
           </figure>
+          <figure>
+            <img src="images/bid-day-cake.jpg" alt="Omega members celebrating Bid Day with a cake">
+          </figure>
+          <figure>
+            <img src="images/vintage-group.jpg" alt="Vintage group portrait of Omega members">
+          </figure>
           <!-- duplicate set for seamless loop -->
           <figure aria-hidden="true">
             <img src="images/chapter-hero.jpg" alt="" aria-hidden="true">
@@ -273,6 +278,12 @@
           </figure>
           <figure aria-hidden="true">
             <img src="images/pumpkin-patch.jpg" alt="" aria-hidden="true">
+          </figure>
+          <figure aria-hidden="true">
+            <img src="images/bid-day-cake.jpg" alt="" aria-hidden="true">
+          </figure>
+          <figure aria-hidden="true">
+            <img src="images/vintage-group.jpg" alt="" aria-hidden="true">
           </figure>
         </div>
       </div>
@@ -510,6 +521,8 @@ We'll discuss the chapter's financial circumstances, the decisions ahead, and th
       var half = track.scrollWidth / 2;
       if (marquee.scrollLeft >= half) {
         marquee.scrollLeft -= half;
+      } else if (marquee.scrollLeft <= 0) {
+        marquee.scrollLeft += half;
       }
     }
 
@@ -522,11 +535,17 @@ We'll discuss the chapter's financial circumstances, the decisions ahead, and th
     }
 
     var paused = false;
-    var speed = 0.4; // px per frame, slow continuous drift
+    var speed = 0.6; // px per frame, slow continuous drift
+    var driftRemainder = 0;
 
     function tick() {
       if (!paused) {
-        marquee.scrollLeft += speed;
+        driftRemainder += speed;
+        var wholePixels = Math.floor(driftRemainder);
+        if (wholePixels >= 1) {
+          marquee.scrollLeft += wholePixels;
+          driftRemainder -= wholePixels;
+        }
       }
       wrapIfNeeded();
       requestAnimationFrame(tick);
