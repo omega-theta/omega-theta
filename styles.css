@@ -362,7 +362,7 @@ section[id] {
 .legacy-frame img.legacy-frame-icon {
   filter: none;
   object-fit: contain;
-  padding: 42px;
+  padding: 30px;
   background: var(--white);
 }
 
@@ -902,7 +902,7 @@ section[id] {
   .legacy-frame { width: 108px; }
   .legacy-frame img,
   .legacy-frame-placeholder { width: 108px; height: 140px; }
-  .legacy-frame img.legacy-frame-icon { padding: 32px; }
+  .legacy-frame img.legacy-frame-icon { padding: 22px; }
 
   .action { padding: 48px 0; }
   .section-title { margin-bottom: 32px; }
