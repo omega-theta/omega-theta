@@ -73,31 +73,28 @@ Invest in Our Collegians
 support sisterhood & recruitment
 
 # ACTION_2_BODY_1
-Collegiate members need the resources, preparation, and confidence to show
-potential new members what makes Omega Theta special. Financial constraints have
-limited our ability to provide the programming, supplies, and experiences that
-foster connection and bring the Theta experience
-to life.
+Our collegians deserve the resources, preparation, and experiences to share
+what makes Omega special with the next generation of Theta women. But
+financial constraints have limited our ability to provide the programming,
+supplies, and events that bring the Theta experience to life.
 
 # ACTION_2_BODY_2
-Alumnae can help bridge that gap by donating supplies, sponsoring an event,
-sharing a professional connection, or volunteering your time to make an
-immediate impact on our collegians.
+Alumnae can help change that. Whether you donate supplies, sponsor a
+sisterhood event, share your professional expertise, or connect us with
+potential partners, your contribution can make an immediate difference in
+the collegiate experience.
 
-# ACTION_2_LIST_1_LINK
-Sisterhood Amazon Wishlist
+# ACTION_2_LIST_1
+<strong>Give what we need.</strong> Shop our <a href="https://www.amazon.com" class="btn-placeholder" data-placeholder="sisterhood-wishlist" target="_blank" rel="noopener">Sisterhood Amazon Wishlist</a> or <a href="https://www.amazon.com" class="btn-placeholder" data-placeholder="recruitment-wishlist" target="_blank" rel="noopener">Recruitment Amazon Wishlist</a>.
 
-# ACTION_2_LIST_2_LINK
-Recruitment Amazon Wishlist
+# ACTION_2_LIST_2
+<strong>Create meaningful experiences.</strong> Sponsor a sisterhood event, meal, or recruitment experience.
 
 # ACTION_2_LIST_3
-Sponsor a sisterhood event, meal, or recruitment experience
+<strong>Share your expertise.</strong> Lead a branding, marketing, or conversation workshop to help members prepare for recruitment.
 
 # ACTION_2_LIST_4
-Host a branding, marketing, or conversation workshop for recruitment
-
-# ACTION_2_LIST_5
-Connect us with brands interested in sponsoring collegiate events
+<strong>Bring new partners to the table.</strong> Connect us with brands and businesses interested in sponsoring collegiate events or supporting our chapter.
 
 # ACTION_2_BUTTON
 Volunteer or Sponsor
