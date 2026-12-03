@@ -70,74 +70,51 @@ To donate by check or discuss alumnae dedication opportunities at the facility, 
 Invest in Our Collegians
 
 # ACTION_2_EXPLAINER
-support sisterhood & recruitment
+share your time, resources, and connections
 
 # ACTION_2_BODY_1
-Our collegians deserve the resources, preparation, and experiences to share
-what makes Omega special with the next generation of Theta women. But
-financial constraints have limited our ability to provide the programming,
-supplies, and events that bring the Theta experience to life.
+Our collegians deserve the resources, preparation, and connections to thrive
+at Omega and beyond. You don't have to make a financial contribution to make
+a meaningful difference&mdash;your time, expertise, and network can open doors
+for the next generation of Theta women.
 
-# ACTION_2_BODY_2
-Alumnae can help change that. Whether you donate supplies, sponsor a
-sisterhood event, share your professional expertise, or connect us with
-potential partners, your contribution can make an immediate difference in
-the collegiate experience.
-
-# ACTION_2_LIST_2
+# ACTION_2_LIST_1
 <strong>Create meaningful experiences.</strong> Sponsor a sisterhood event, meal, or recruitment experience.
 
-# ACTION_2_LIST_3
-<strong>Share your expertise.</strong> Lead a branding, marketing, or conversation workshop to help members prepare for recruitment.
-
-# ACTION_2_LIST_4
-<strong>Bring new partners to the table.</strong> Connect us with brands and businesses interested in sponsoring collegiate events or supporting our chapter.
-
-# ACTION_2_BUTTON
-Volunteer or Sponsor
-
-# ACTION_3_LEAD
-Open Doors
-
-# ACTION_3_EXPLAINER
-share your time, experience, and connections
-
-# ACTION_3_BODY
-You don't have to make a financial contribution to make a meaningful difference.
-Your experience, expertise, and connections can open doors for the next
-generation of Theta women.
-
-# ACTION_3_LIST_1
+# ACTION_2_LIST_2
 <strong>Create career opportunities.</strong> Share internships, job openings, post-grad opportunities, or introductions to hiring managers in your network.
 
-# ACTION_3_LIST_2
+# ACTION_2_LIST_3
 <strong>Mentor a member.</strong> Offer career advice, resume reviews, interview preparation, or one-on-one mentorship.
 
-# ACTION_3_LIST_3
-<strong>Share your expertise.</strong> Host a career panel, lead a professional development workshop, or speak about your industry, virtually or in person.
+# ACTION_2_LIST_4
+<strong>Share your expertise.</strong> Host a career panel, lead a professional development or branding workshop, or speak about your industry, virtually or in person.
 
-# ACTION_3_LIST_4
-<strong>Support chapter programming.</strong> Volunteer your time or professional expertise to help with recruitment, leadership development, financial literacy, or other chapter initiatives.
+# ACTION_2_LIST_5
+<strong>Make an introduction.</strong> Connect active members with alumnae, professionals, or businesses that could support their career paths or sponsor collegiate events.
 
-# ACTION_3_BUTTON
-Share an Opportunity
+# ACTION_2_BUTTON
+Open a Door
 
-# ACTION_4_LEAD
+# ACTION_3_LEAD
 Volunteer
 
-# ACTION_4_EXPLAINER
+# ACTION_3_EXPLAINER
 help guide our chapter forward
 
-# ACTION_4_BODY
+# ACTION_3_BODY
 Omega needs alumnae who are willing to invest their time and expertise in
 securing our chapter's future. Whether you can commit to ongoing involvement or
 simply attend a meeting and learn more, your participation matters.
 
-# ACTION_4_LIST_1
+# ACTION_3_LIST_1
 <strong>Facility Corporation Board:</strong> Join our alumnae-led Facility Corporation Board or attend our monthly virtual meetings to learn more about how you can help support Omega's facility and financial sustainability. Contact Belle Brzezienski at <a href="mailto:omegathetafcbpresident@gmail.com">omegathetafcbpresident@gmail.com</a>.
 
-# ACTION_4_LIST_2
+# ACTION_3_LIST_2
 <strong>Omega Advisory Board:</strong> Volunteer your time, experience, and mentorship to support our collegiate members and chapter operations. Contact Marissa Vessels Barnes at <a href="mailto:omegathetaadvisoryboardchair@gmail.com">omegathetaadvisoryboardchair@gmail.com</a>.
+
+# ACTION_3_BUTTON
+Get Involved
 
 # EVENT_EYEBROW
 Join us January 16, 2027
