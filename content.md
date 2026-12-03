@@ -73,10 +73,11 @@ Invest in Our Collegians
 share your time, resources, and connections
 
 # ACTION_2_BODY_1
-Our collegians deserve the resources, preparation, and connections to thrive
-at Omega and beyond. You don't have to make a financial contribution to make
-a meaningful difference&mdash;your time, expertise, and network can open doors
-for the next generation of Theta women.
+Our collegians need help highlighting the best of Omega&mdash;through sisterhood
+events, recruitment, and the everyday experiences that bring the Theta
+experience to life. Alumnae support, whether by sponsoring an event, sharing
+your expertise, or opening doors through your network, can make an immediate
+difference in the collegiate experience.
 
 # ACTION_2_LIST_1
 <strong>Support recruitment prep.</strong> Lead a branding, marketing, or conversation workshop to help members prepare for recruitment.
@@ -207,9 +208,9 @@ The Facility Corporation Board is an alumnae-led group that owns and stewards Om
 Who can I contact with questions?
 
 # FAQ_4_A
-FCB President: Belle Brzezienski - omegathetafcbpresident@gmail.com<br>
-Advisory Board Chair: Marissa Vessels Barnes - omegathetaadvisoryboardchair@gmail.com<br>
-Omega Chapter 2027 President: Cece Hammond - omegathetaceo@gmail.com
+FCB President: Belle Brzezienski - <a href="mailto:omegathetafcbpresident@gmail.com">omegathetafcbpresident@gmail.com</a><br>
+Advisory Board Chair: Marissa Vessels Barnes - <a href="mailto:omegathetaadvisoryboardchair@gmail.com">omegathetaadvisoryboardchair@gmail.com</a><br>
+Omega Chapter 2027 President: Cece Hammond - <a href="mailto:omegathetaceo@gmail.com">omegathetaceo@gmail.com</a>
 
 # FAQ_5_Q
 What happens if we don't meet our fundraising goal?
