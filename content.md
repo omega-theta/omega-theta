@@ -156,7 +156,7 @@ and virtual participation will be available.
 RSVPs are highly encouraged to help us get an accurate headcount for refreshments.
 
 # EVENT_META
-2723 Durant Avenue, Berkeley &nbsp;|&nbsp; In-person + virtual participation
+2723 Durant Avenue, Berkeley &nbsp;|&nbsp; 2-4PM PT &nbsp;|&nbsp; In-person + virtual participation
 
 # STORY_QUOTE_1
 A legacy rooted in sisterhood.
