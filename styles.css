@@ -738,13 +738,13 @@ section[id] {
 .rsvp-form-wrap iframe {
   width: 100%;
   max-width: 640px;
-  height: 1650px;
+  height: 1750px;
   border: none;
 }
 
 @media (max-width: 600px) {
   .rsvp-form-section { padding: 40px 0 48px; }
-  .rsvp-form-wrap iframe { height: 1850px; }
+  .rsvp-form-wrap iframe { height: 1950px; }
 }
 
 /* ---------- FAQ ---------- */
