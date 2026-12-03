@@ -79,19 +79,19 @@ a meaningful difference&mdash;your time, expertise, and network can open doors
 for the next generation of Theta women.
 
 # ACTION_2_LIST_1
-<strong>Create meaningful experiences.</strong> Sponsor a sisterhood event, meal, or recruitment experience.
-
-# ACTION_2_LIST_2
 <strong>Support recruitment prep.</strong> Lead a branding, marketing, or conversation workshop to help members prepare for recruitment.
 
+# ACTION_2_LIST_2
+<strong>Create meaningful experiences.</strong> Sponsor a sisterhood event, meal, or recruitment experience.
+
 # ACTION_2_LIST_3
-<strong>Create career opportunities.</strong> Share internships, job openings, post-grad opportunities, or introductions to hiring managers in your network.
+<strong>Host a career event.</strong> Lead a professional development workshop or panel at the chapter house, or speak about your industry, virtually or in person.
 
 # ACTION_2_LIST_4
-<strong>Mentor a member.</strong> Offer career advice, resume reviews, interview preparation, or one-on-one mentorship.
+<strong>Create career opportunities.</strong> Share internships, job openings, post-grad opportunities, or introductions to hiring managers in your network.
 
 # ACTION_2_LIST_5
-<strong>Host a career event.</strong> Lead a professional development workshop or panel, or speak about your industry, virtually or in person.
+<strong>Mentor a member.</strong> Offer career advice, resume reviews, interview preparation, or one-on-one mentorship.
 
 # ACTION_2_LIST_6
 <strong>Make an introduction.</strong> Connect active members with alumnae, professionals, or businesses that could support their career paths or sponsor collegiate events.
